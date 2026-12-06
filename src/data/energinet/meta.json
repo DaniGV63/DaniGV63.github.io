@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T14:42:46+00:00",
+ "generatedAt": "2026-12-06T14:42:18+00:00",
  "window": {
   "from": "2025-03-04T11:00:00+00:00",
-  "to": "2026-11-25T23:00:00+00:00"
+  "to": "2026-11-26T23:00:00+00:00"
  },
- "hours": 15041,
- "localHours": 14222,
+ "hours": 15065,
+ "localHours": 14246,
  "localExcludedHours": 819,
  "area": "DK2",
  "municipality": {
@@ -46,78 +46,78 @@
  },
  "k": 3,
  "silhouette": {
-  "3": 0.225,
-  "4": 0.19,
-  "5": 0.169,
-  "6": 0.162
+  "3": 0.224,
+  "4": 0.189,
+  "5": 0.17,
+  "6": 0.164
  },
  "explained": [
-  0.316,
+  0.317,
   0.285
  ],
  "outliers": 151,
  "localOverall": {
-  "hours": 14222,
+  "hours": 14246,
   "median": 0.11,
-  "p25": 0.038,
+  "p25": 0.037,
   "p75": 0.15
  },
  "clusters": [
   {
    "id": 0,
-   "hours": 7318,
-   "share": 0.4865,
+   "hours": 7323,
+   "share": 0.4861,
    "label": "low wind and solar in DK2 · low wind and solar in DK1",
    "mean": {
-    "re_share_dk1": 0.479,
-    "re_share_dk2": 0.246,
-    "inertia_dk2": 7.093,
-    "inertia_nordic": 198.828,
-    "fcr_mw": 122.102,
-    "imbalance_gap_eur": 90.209
+    "re_share_dk1": 0.478,
+    "re_share_dk2": 0.245,
+    "inertia_dk2": 7.098,
+    "inertia_nordic": 198.873,
+    "fcr_mw": 122.147,
+    "imbalance_gap_eur": 90.384
    },
    "local": {
-    "hours": 6603,
+    "hours": 6608,
     "median": 0.12,
-    "p25": 0.065,
+    "p25": 0.063,
     "p75": 0.151
    }
   },
   {
    "id": 1,
-   "hours": 784,
+   "hours": 785,
    "share": 0.0521,
    "label": "calm balancing",
    "mean": {
     "re_share_dk1": 0.68,
     "re_share_dk2": 0.354,
-    "inertia_dk2": 6.561,
-    "inertia_nordic": 182.597,
-    "fcr_mw": 123.042,
+    "inertia_dk2": 6.562,
+    "inertia_nordic": 182.676,
+    "fcr_mw": 123.048,
     "imbalance_gap_eur": 0.0
    },
    "local": {
-    "hours": 758,
+    "hours": 759,
     "median": 0.118,
-    "p25": 0.047,
+    "p25": 0.046,
     "p75": 0.155
    }
   },
   {
    "id": 2,
-   "hours": 6939,
-   "share": 0.4613,
+   "hours": 6957,
+   "share": 0.4618,
    "label": "high wind and solar in DK2 · high wind and solar in DK1",
    "mean": {
     "re_share_dk1": 0.986,
     "re_share_dk2": 0.575,
     "inertia_dk2": 5.615,
-    "inertia_nordic": 165.193,
-    "fcr_mw": 119.338,
-    "imbalance_gap_eur": 63.458
+    "inertia_nordic": 165.333,
+    "fcr_mw": 119.357,
+    "imbalance_gap_eur": 63.546
    },
    "local": {
-    "hours": 6861,
+    "hours": 6879,
     "median": 0.087,
     "p25": 0.028,
     "p75": 0.146
@@ -127,20 +127,20 @@
  "model": {
   "target": "DK2 inertia well below its level of the previous 30 days",
   "thresholdGWs": -1.79,
-  "trainHours": 11744,
-  "testHours": 2937,
-  "testFrom": "2026-07-26T13:00:00+00:00",
-  "lowShareTest": 0.178,
+  "trainHours": 11764,
+  "testHours": 2941,
+  "testFrom": "2026-07-27T09:00:00+00:00",
+  "lowShareTest": 0.182,
   "baseline": {
-   "auc": 0.677,
-   "average_precision": 0.284
+   "auc": 0.663,
+   "average_precision": 0.281
   },
   "withRenewables": {
-   "auc": 0.695,
-   "average_precision": 0.295
+   "auc": 0.679,
+   "average_precision": 0.291
   },
-  "aucGain": 0.017,
-  "chance": 0.178
+  "aucGain": 0.016,
+  "chance": 0.182
  },
  "correlations": {
   "columns": [
@@ -158,7 +158,7 @@
     0.73,
     -0.22,
     -0.25,
-    0.06,
+    0.05,
     -0.03,
     -0.07
    ],
@@ -190,7 +190,7 @@
     0.12
    ],
    [
-    0.06,
+    0.05,
     0.08,
     0.15,
     0.24,
@@ -222,122 +222,122 @@
   {
    "key": 0,
    "median": 0.135,
-   "hours": 589
+   "hours": 590
   },
   {
    "key": 1,
    "median": 0.137,
-   "hours": 591
+   "hours": 592
   },
   {
    "key": 2,
-   "median": 0.136,
-   "hours": 591
-  },
-  {
-   "key": 3,
-   "median": 0.136,
-   "hours": 590
-  },
-  {
-   "key": 4,
-   "median": 0.136,
-   "hours": 588
-  },
-  {
-   "key": 5,
-   "median": 0.144,
-   "hours": 592
-  },
-  {
-   "key": 6,
-   "median": 0.129,
-   "hours": 593
-  },
-  {
-   "key": 7,
-   "median": 0.113,
-   "hours": 592
-  },
-  {
-   "key": 8,
-   "median": 0.109,
-   "hours": 591
-  },
-  {
-   "key": 9,
-   "median": 0.106,
-   "hours": 592
-  },
-  {
-   "key": 10,
-   "median": 0.102,
-   "hours": 596
-  },
-  {
-   "key": 11,
-   "median": 0.099,
-   "hours": 597
-  },
-  {
-   "key": 12,
-   "median": 0.092,
-   "hours": 598
-  },
-  {
-   "key": 13,
-   "median": 0.091,
-   "hours": 596
-  },
-  {
-   "key": 14,
-   "median": 0.091,
-   "hours": 594
-  },
-  {
-   "key": 15,
-   "median": 0.098,
-   "hours": 594
-  },
-  {
-   "key": 16,
-   "median": 0.098,
-   "hours": 594
-  },
-  {
-   "key": 17,
-   "median": 0.099,
-   "hours": 593
-  },
-  {
-   "key": 18,
-   "median": 0.104,
-   "hours": 590
-  },
-  {
-   "key": 19,
-   "median": 0.111,
-   "hours": 590
-  },
-  {
-   "key": 20,
-   "median": 0.119,
-   "hours": 593
-  },
-  {
-   "key": 21,
-   "median": 0.125,
-   "hours": 592
-  },
-  {
-   "key": 22,
    "median": 0.135,
    "hours": 592
   },
   {
+   "key": 3,
+   "median": 0.136,
+   "hours": 591
+  },
+  {
+   "key": 4,
+   "median": 0.136,
+   "hours": 589
+  },
+  {
+   "key": 5,
+   "median": 0.144,
+   "hours": 593
+  },
+  {
+   "key": 6,
+   "median": 0.129,
+   "hours": 594
+  },
+  {
+   "key": 7,
+   "median": 0.113,
+   "hours": 593
+  },
+  {
+   "key": 8,
+   "median": 0.109,
+   "hours": 592
+  },
+  {
+   "key": 9,
+   "median": 0.106,
+   "hours": 593
+  },
+  {
+   "key": 10,
+   "median": 0.102,
+   "hours": 597
+  },
+  {
+   "key": 11,
+   "median": 0.099,
+   "hours": 598
+  },
+  {
+   "key": 12,
+   "median": 0.092,
+   "hours": 599
+  },
+  {
+   "key": 13,
+   "median": 0.09,
+   "hours": 597
+  },
+  {
+   "key": 14,
+   "median": 0.091,
+   "hours": 595
+  },
+  {
+   "key": 15,
+   "median": 0.097,
+   "hours": 595
+  },
+  {
+   "key": 16,
+   "median": 0.097,
+   "hours": 595
+  },
+  {
+   "key": 17,
+   "median": 0.099,
+   "hours": 594
+  },
+  {
+   "key": 18,
+   "median": 0.104,
+   "hours": 591
+  },
+  {
+   "key": 19,
+   "median": 0.111,
+   "hours": 591
+  },
+  {
+   "key": 20,
+   "median": 0.119,
+   "hours": 594
+  },
+  {
+   "key": 21,
+   "median": 0.125,
+   "hours": 593
+  },
+  {
+   "key": 22,
+   "median": 0.135,
+   "hours": 593
+  },
+  {
    "key": 23,
    "median": 0.142,
-   "hours": 594
+   "hours": 595
   }
  ],
  "localByMonth": [
@@ -393,8 +393,8 @@
   },
   {
    "key": 11,
-   "median": 0.12,
-   "hours": 1225
+   "median": 0.118,
+   "hours": 1249
   },
   {
    "key": 12,
@@ -403,24 +403,24 @@
   }
  ],
  "latestDay": {
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "hours": 24,
   "lowestInertia": {
-   "hour": "2026-11-25T04:00:00+00:00",
-   "value": 8.91
+   "hour": "2026-11-26T05:00:00+00:00",
+   "value": 7.03
   },
   "highestRenewablesDK1": {
-   "hour": "2026-11-25T12:00:00+00:00",
-   "value": 0.695
+   "hour": "2026-11-26T03:00:00+00:00",
+   "value": 0.434
   },
   "widestImbalanceGap": {
-   "hour": "2026-11-25T11:00:00+00:00",
-   "value": 384.8
+   "hour": "2026-11-26T09:00:00+00:00",
+   "value": 386.1
   },
-  "aarhusRenewableMedian": 0.052,
+  "aarhusRenewableMedian": 0.02,
   "clusterHours": {
-   "0": 22,
-   "1": 2
+   "0": 23,
+   "1": 1
   }
  }
 }
